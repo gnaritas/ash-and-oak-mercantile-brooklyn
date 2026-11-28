@@ -1,0 +1,9 @@
+{
+  "name": "ash-and-oak-mercantile-brooklyn-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ash & Oak Mercantile — Brooklyn MI — women's clothing boutique & gifts (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

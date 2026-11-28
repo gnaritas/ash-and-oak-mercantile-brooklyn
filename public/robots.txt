@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /thanks
+Disallow: /open
+Disallow: /healthz
+
+Sitemap: https://ash-and-oak-mercantile-brooklyn-demo.up.railway.app/sitemap.xml
