@@ -15,6 +15,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.12;margin:0}
 p{margin:0 0 1em}
 a{color:var(--sage-dk)}
 address{font-style:normal}
+a[href^="tel:"]{white-space:nowrap}
 .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:12px;top:12px;background:var(--ink);color:var(--bone);padding:8px 14px;z-index:9;border-radius:6px}
@@ -148,4 +149,7 @@ footer address a:hover{text-decoration:underline}
   .hero{padding:44px 0 30px}
   .bar{flex-direction:column;align-items:flex-start;gap:10px}
   .ctaband-inner{padding:32px 24px}
+}
+@media (max-width:480px){
+  .chanbig{font-size:17px}
 }
